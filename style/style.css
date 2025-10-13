@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 30px;
+}
+
+.container {
+  background-color: #fff;
+  padding: 20px 40px;
+  max-width: 600px;
+  margin: auto;
+}
+
+h2 {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+.form {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="url"] {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.name-fields,
+.phone-fields,
+.city-state-fields {
+  display: flex;
+  gap: 10px;
+}
+
+.name-fields input,
+.phone-fields input,
+.city-state-fields{
+  flex: 1;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.checkbox {
+    margin-top: 15px;
+}
+
+.success-box {
+    background: #e6ffe6;
+    border: 1px solid green;
+    color: green;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.error-box {
+    background: #ffe6e6;
+    border: 1px solid red;
+    color: red;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+ul {
+    padding-left: 20px;
+}
